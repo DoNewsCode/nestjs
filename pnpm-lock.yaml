@@ -120,8 +120,8 @@ importers:
         specifier: 18.3.2
         version: 18.3.2
       js-yaml:
-        specifier: 5.5.0
-        version: 5.5.0
+        specifier: 5.5.1
+        version: 5.5.1
       lodash:
         specifier: 4.18.1
         version: 4.18.1
@@ -3176,6 +3176,10 @@ packages:
 
   js-yaml@5.5.0:
     resolution: {integrity: sha512-paNr4LFIFPjeeSmwNYdrb8FafLLG/Cr2Af3GjbsHJ5CxIjH4r0c2emlmRdAtpPAieP1gRVzk6buBbVP5gBMGAg==}
+    hasBin: true
+
+  js-yaml@5.5.1:
+    resolution: {integrity: sha512-yGfcrUmqLe9gF2XWYmoS05HHltnn8w+OW/F7EYBUXXTnqTRjOcliEcSQ/K4joI5ioKhwkAemxHAnxMNuwT5JLg==}
     hasBin: true
 
   jsbn@1.1.0:
@@ -8085,6 +8089,10 @@ snapshots:
       argparse: 2.0.1
 
   js-yaml@5.5.0:
+    dependencies:
+      argparse: 3.0.3
+
+  js-yaml@5.5.1:
     dependencies:
       argparse: 3.0.3
 
