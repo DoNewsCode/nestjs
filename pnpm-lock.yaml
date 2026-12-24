@@ -182,8 +182,8 @@ importers:
   packages/nestjs-tracing:
     dependencies:
       axios:
-        specifier: 1.22.0
-        version: 1.22.0
+        specifier: 1.23.0
+        version: 1.23.0
       jaeger-client:
         specifier: ^3.18.1
         version: 3.19.0
@@ -196,7 +196,7 @@ importers:
         version: 1.14.7
       '@nestjs/axios':
         specifier: 12.0.3
-        version: 12.0.3(@nestjs/common@11.2.15(reflect-metadata@0.2.2)(rxjs@7.8.2))(axios@1.22.0)(rxjs@7.8.2)
+        version: 12.0.3(@nestjs/common@11.2.15(reflect-metadata@0.2.2)(rxjs@7.8.2))(axios@1.23.0)(rxjs@7.8.2)
       '@nestjs/common':
         specifier: 11.2.15
         version: 11.2.15(reflect-metadata@0.2.2)(rxjs@7.8.2)
@@ -1652,8 +1652,8 @@ packages:
     resolution: {integrity: sha512-wvUjBtSGN7+7SjNpq/9M2Tg350UZD3q62IFZLbRAR1bSMlCo1ZaeW+BJ+D090e4hIIZLBcTDWe4Mh4jvUDajzQ==}
     engines: {node: '>= 0.4'}
 
-  axios@1.22.0:
-    resolution: {integrity: sha512-lVasoE0YvI6ep7jo1dAsukB7lV6VO7uqQZv03ylIc4g7Y2Vamnl0Fim+EBPgp24gUPgqbDXRAMvynAW4KK119g==}
+  axios@1.23.0:
+    resolution: {integrity: sha512-S/cGPf+AbgUwF3JU0/oGMEcYCKIcO7srHhHN+Y72g1cP/3pk/S0a7jF8plEXjc+d4QxmTshmK3m7tvSYnEYuCQ==}
 
   b4a@1.6.7:
     resolution: {integrity: sha512-OnAYlL5b7LEkALw87fUVafQw5rVR9RjwGd4KUwNQ6DrrNmaVaUCgLipfVlzrPQ4tWOR9P0IXGNOx50jYCCdSJg==}
@@ -5415,10 +5415,10 @@ snapshots:
       '@emnapi/runtime': 1.4.5
       '@tybys/wasm-util': 0.9.0
 
-  '@nestjs/axios@12.0.3(@nestjs/common@11.2.15(reflect-metadata@0.2.2)(rxjs@7.8.2))(axios@1.22.0)(rxjs@7.8.2)':
+  '@nestjs/axios@12.0.3(@nestjs/common@11.2.15(reflect-metadata@0.2.2)(rxjs@7.8.2))(axios@1.23.0)(rxjs@7.8.2)':
     dependencies:
       '@nestjs/common': 11.2.15(reflect-metadata@0.2.2)(rxjs@7.8.2)
-      axios: 1.22.0
+      axios: 1.23.0
       rxjs: 7.8.2
 
   '@nestjs/common@11.2.15(reflect-metadata@0.2.2)(rxjs@7.8.2)':
@@ -6276,7 +6276,7 @@ snapshots:
     dependencies:
       possible-typed-array-names: 1.1.0
 
-  axios@1.22.0:
+  axios@1.23.0:
     dependencies:
       follow-redirects: 1.16.3
       form-data: 4.0.6
